@@ -1,0 +1,3 @@
+# Chinese Simplified
+
+简体中文
