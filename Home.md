@@ -1,8 +1,7 @@
-Welcome to the sandbox wiki!
+# sandbox
+Practice of Github
 
-This is a shell application for handling the Disk of GrandiaX.
+[View Wiki In English](https://github.com/eviluess/sandbox/wiki/en)
 
-All softwares below will be moved here, with sources opened:
-
-http://eviluess.droppages.com/
+[查看中文版说明](https://github.com/eviluess/sandbox/wiki/chs)
 
