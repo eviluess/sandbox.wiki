@@ -7,6 +7,12 @@ Practice of Github
 
 [download](https://github.com/eviluess/sandbox/raw/master/presets.zip)
 
+Donate
+
+<img src="https://github.com/eviluess/sandbox/releases/download/draft-release/default.png" width=220px/>
+
+
+
 
 
 
